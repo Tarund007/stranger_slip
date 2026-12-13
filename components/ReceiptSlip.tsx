@@ -65,7 +65,7 @@ export const ReceiptSlip = forwardRef<HTMLDivElement, ReceiptSlipProps>(
             <span>TDX-58</span>
           </div>
           <div className="mt-1 text-center text-[9.5px] tracking-[0.08em] text-zinc-400">
-            stranger-receipt · @general__td
+           · stranger-receipt · 
           </div>
         </div>
 
