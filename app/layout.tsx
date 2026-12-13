@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, JetBrains_Mono, Caveat } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -38,6 +39,7 @@ export default function RootLayout({
     >
       <body className="bg-[#121212] text-zinc-100 antialiased selection:bg-amber-300/30 selection:text-amber-200 overflow-x-hidden">
         {children}
+        <Analytics />
       </body>
     </html>
   );
